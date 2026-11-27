@@ -1,4 +1,4 @@
-## Weekly Review — 2026-11-21
+## Weekly Review — 2026-11-28
 
 _Window: rolling Sharpe over last 30 trades; loss-streak window 10 trades; decay alert if realised < 50% of historical_
 
